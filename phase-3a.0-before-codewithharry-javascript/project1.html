@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+
+        <!-- CSS STYLE  -->
+        <style>
+            .inside-container{
+                text-align: center;
+                background: #e4dcdc;
+                margin: 0 250px;
+                padding: 50px 0 70px 0;
+                border-radius: 20px;
+            }
+        </style>
+    </head>
+
+
+    <body>
+        <!-- HTML BODY  -->
+        <div class="container">
+            <div class="inside-container">
+                <h1>Current Time : <span id="times"></span></h1>
+                <p>We have got you covered</p>
+                <p>We are here to show the time for different countires.</p>
+                <button class="btn">Browse Time</button>
+            </div>
+        </div>
+
+
+
+        <!-- JAVASCRIPT -->
+        <script>  
+            // MANISH CODE 
+            setInterval(() => {
+                let time = new Date();
+                hours = time.getHours();
+                min = time.getMinutes();
+                sec = time.getSeconds();
+                date = time.toLocaleDateString()
+                document.getElementById("times").innerHTML = hours + ':' + min + ':' + sec + '<br>Date : ' + date;
+            }, 1000);
+
+
+            // HARRY BHAI - Tutorial Code 
+            // const options = {weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'};
+            // setInterval(() => {
+            //     let time = new Date();
+            //     let time_in_string = time.getHours() + ':' + time.getMinutes() + ':' + time.getSeconds();
+            //     // let date = time.toLocaleDateString();
+            //     let date = time.toLocaleDateString(undefined, options);
+            //     document.getElementById('times').innerHTML = time_in_string + "<br>Date : " + date;
+            // }, 1000);
+        </script>
+    </body>
+</html>
+
+
+
+
+
